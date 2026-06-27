@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bubble Rush Arena</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-wrap" aria-label="Bubble Rush Arena game">
+        <div class="hud">
+          <div>
+            <span class="label">Stage</span>
+            <strong id="stage">1</strong>
+          </div>
+          <div>
+            <span class="label">Time</span>
+            <strong id="time">120</strong>
+          </div>
+          <div>
+            <span class="label">Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span class="label">Power</span>
+            <strong id="power">2</strong>
+          </div>
+          <div>
+            <span class="label">Balloons</span>
+            <strong id="balloons">1</strong>
+          </div>
+          <div>
+            <span class="label">Needles</span>
+            <strong id="needles">0</strong>
+          </div>
+          <div>
+            <span class="label">Status</span>
+            <strong id="status">Ready</strong>
+          </div>
+        </div>
+
+        <div class="canvas-frame">
+          <canvas id="game" width="624" height="528" aria-label="game canvas"></canvas>
+          <div id="overlay" class="overlay">
+            <h1>Bubble Rush Arena</h1>
+            <p>물풍선을 놓고 블록을 터뜨려 상대를 모두 잡으세요.</p>
+            <button id="startBtn" type="button">시작</button>
+          </div>
+        </div>
+
+        <div class="controls" aria-label="controls">
+          <div class="key-hints" aria-hidden="true">
+            <span><kbd>WASD</kbd> / <kbd>↑↓←→</kbd></span>
+            <span><kbd>Space</kbd></span>
+            <span><kbd>N</kbd></span>
+            <span><kbd>R</kbd></span>
+          </div>
+          <div class="touch-controls" aria-label="touch controls">
+            <div class="dpad" aria-label="movement">
+              <button class="pad empty" type="button" aria-hidden="true" tabindex="-1"></button>
+              <button class="pad" type="button" data-hold-key="arrowup" aria-label="위">↑</button>
+              <button class="pad empty" type="button" aria-hidden="true" tabindex="-1"></button>
+              <button class="pad" type="button" data-hold-key="arrowleft" aria-label="왼쪽">←</button>
+              <button class="pad center" type="button" data-action="needle" aria-label="바늘">N</button>
+              <button class="pad" type="button" data-hold-key="arrowright" aria-label="오른쪽">→</button>
+              <button class="pad empty" type="button" aria-hidden="true" tabindex="-1"></button>
+              <button class="pad" type="button" data-hold-key="arrowdown" aria-label="아래">↓</button>
+              <button class="pad empty" type="button" aria-hidden="true" tabindex="-1"></button>
+            </div>
+            <button class="bomb-button" type="button" data-action="bomb" aria-label="물풍선">●</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./game.js"></script>
+  </body>
+</html>
